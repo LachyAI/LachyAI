@@ -92,11 +92,11 @@ Every build follows the same four steps, in this order. <a href="https://lachlan
 Latest from [lachlancb.me](https://lachlancb.me). Refreshed automatically twice a day.
 
 <!-- WRITING:START -->
+- **[Claude Cowork Use Cases: What It Is Actually Good For](https://lachlancb.me/claude-cowork-use-cases/)** <sub>· 29 Dec 2026</sub>
 - **[Is Claude Cowork Free? What It Actually Costs in 2026](https://lachlancb.me/is-claude-cowork-free/)** <sub>· 18 Dec 2026</sub>
 - **[Claude Code Code Review: How to Use It on Real Projects](https://lachlancb.me/claude-code-code-review/)** <sub>· 4 Dec 2026</sub>
 - **[Claude Code Subagents: A Working Guide for Real Projects](https://lachlancb.me/claude-code-subagents-working-guide/)** <sub>· 22 Nov 2026</sub>
 - **[How to Start a Digital Marketing Agency: Four Years In](https://lachlancb.me/how-to-start-a-digital-marketing-agency/)** <sub>· 11 Nov 2026</sub>
-- **[Claude Code Hooks: A Practical Setup Guide](https://lachlancb.me/claude-code-hooks-setup-guide/)** <sub>· 30 Oct 2026</sub>
 <!-- WRITING:END -->
 
 <br />
